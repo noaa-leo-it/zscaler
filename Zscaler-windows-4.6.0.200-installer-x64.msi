@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+	<title>Access Launchpad</title>
+	<link rel="icon" type="image/png" href="data:image/png;base64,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" />
+	<link href="https://launchpad.nasa.gov/icam/api/assets/icam-api-hsts.css" rel="stylesheet" type="text/css" />
+	<link href="/icam/api/assets/launchpad-2.0.2.css" rel="stylesheet" type="text/css" />
+	<script src="/icam/api/assets/launchpad-2.0.0.js" type="application/javascript"></script>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+	<meta http-equiv="Pragma" content="no-cache,no-store"/>
+	<meta http-equiv="cache-control" content="no-cache,no-store"/>	
+</head>
+<body>
+<header id="headerContent" class="sticky-top">
+	<div id="header" class="mb-2">
+		<nav class="container" role="navigation">
+			<div class="row pt-1">
+				<div class="col pl-0">
+					<a tabindex="1" class="btn logo-button" href="https://auth.launchpad.nasa.gov/login?level=20&TYPE=33554433&REALMOID=06-a4f9b235-82cd-443f-834c-2b409a96c235&GUID=&SMAUTHREASON=0&METHOD=GET&SMAGENTNAME=-SM-krygPyCTyEF3FBy%2b7ozzav8TAUFIAWUiWSC5lAWniMUDT6BGEY9rpaXEbtPBnPRb&TARGET=-SM-https%3a%2f%2fnics%2elarc%2enasa%2egov%2fdownloads%2fZScaler%2fZscaler--windows--4%2e6%2e0%2e200--installer--x64%2emsi" title="Return to log in" alt="NASA Access Launchpad Logo"></a>
+				</div>
+				<!--Navbar-->
+				<nav class="navbar navbar-light navbar-1 col-auto d-block d-md-none" style="display:hidden;/* display: none; *//* top: 0; *//* right: 0; */">
+
+					<!-- Collapse button -->
+					<button class="navbar-toggler collapsed lp-mobile-dropdown" type="button" data-toggle="collapse" data-target="#navbarSupportedContent15" aria-controls="navbarSupportedContent15" aria-expanded="false" aria-label="Toggle navigation"><img style="height:32px;" src="data:image/png;base64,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" alt="Mobile Menu button" /></button>
+
+					<!-- Collapsible content -->
+					<div class="navbar-collapse collapse" id="navbarSupportedContent15" style="background: white;">
+
+						<!-- Links -->
+						<ul class="navbar-nav mr-auto" id="mobileMenuList">
+							<li class="nav-item active">
+								<a class="text-dark" href="#" data-target="#newuser" data-toggle="modal">First Time User</a>
+								<hr>
+							</li>
+							<li class="nav-item">
+								<a class="text-dark" href="/help?level=20&TYPE=33554433&REALMOID=06-a4f9b235-82cd-443f-834c-2b409a96c235&GUID=&SMAUTHREASON=0&METHOD=GET&SMAGENTNAME=-SM-krygPyCTyEF3FBy%2b7ozzav8TAUFIAWUiWSC5lAWniMUDT6BGEY9rpaXEbtPBnPRb&TARGET=-SM-https%3a%2f%2fnics%2elarc%2enasa%2egov%2fdownloads%2fZScaler%2fZscaler--windows--4%2e6%2e0%2e200--installer--x64%2emsi">Help</a>
+								<hr>
+							</li>
+							<li class="nav-item">
+								<a class="text-dark" href="https://id.nasa.gov/PasswordReset" target="_blank">Forgot Password</a>
+								<hr>
+							</li>
+							<li class="nav-item">
+								<a class="text-dark" href="https://id.nasa.gov/AUIDRetrieval" target="_blank">Find Agency User ID</a>
+							</li>
+						</ul>
+						<!-- Links -->
+
+					</div>
+					<!-- Collapsible content -->
+
+				</nav>
+				<!--/.Navbar-->
+				<div class="col-auto d-md-block d-none align-self-center">
+					<div id="headerLinks" class="d-md-block d-none btn-toolbar float-right" role="toolbar">
+						<a tabindex="2" class="dark-background header-link m-2" href="#" data-target="#newuser" data-toggle="modal">First Time User</a>
+						<a tabindex="3" class="dark-background header-link m-2" href="https://id.nasa.gov/AUIDRetrieval" target="_blank">Find Agency User ID</a>
+						<a tabindex="4" class="dark-background header-link m-2" href="/help?level=20&TYPE=33554433&REALMOID=06-a4f9b235-82cd-443f-834c-2b409a96c235&GUID=&SMAUTHREASON=0&METHOD=GET&SMAGENTNAME=-SM-krygPyCTyEF3FBy%2b7ozzav8TAUFIAWUiWSC5lAWniMUDT6BGEY9rpaXEbtPBnPRb&TARGET=-SM-https%3a%2f%2fnics%2elarc%2enasa%2egov%2fdownloads%2fZScaler%2fZscaler--windows--4%2e6%2e0%2e200--installer--x64%2emsi">Help</a>
+					</div>
+				</div>
+			</div>
+		</nav>
+	</div>
+</header>
+<script type="text/javascript" nonce='yzphyOvzgDORoGOHQBvq/uXosfte1tXaQ5P9vnVfIhLuvA9MVxoeLdplELpMMIRBytdefGsPXKgJKPYIQQUA2g=='>
+$(document).ready(function() {
+	var anchor = window.top.location.hash;
+	if (top != self) {
+		top.location = self.location;
+	}
+	$.ajax({ 
+    			url: "https://auth.launchpad.nasa.gov/icam/api/lp/login.kerb",
+    			xhrFields: { withCredentials: true },
+    			type: "post",
+    			dataType: "json",
+    			data : { "authlevel": "20", "method" : "GET", "parentId": "00000198d1e1b505-2b9a832", "target" : "https%3A%2F%2Fnics.larc.nasa.gov%2Fdownloads%2FZScaler%2FZscaler-windows-4.6.0.200-installer-x64.msi" },
+    			timeout : 30000,
+    			success: function(response) {
+    				if (response.status == "device_signal_required") {
+    					window.location.href = response.uri;
+    				}
+    				else {
+					$('#loader').text('Successful Single Sign On');
+					$('#loaderRedirect').text('Redirecting to nics.larc.nasa.gov.');
+					window.location.href = decodeURIComponent('https%3A%2F%2Fnics.larc.nasa.gov%2Fdownloads%2FZScaler%2FZscaler-windows-4.6.0.200-installer-x64.msi') + anchor;
+				}
+			},
+    			error: function(jqxhr, textStatus, errorThrown) {
+				window.location.href = "https://auth.launchpad.nasa.gov/login" + "?level=" + "20" + "&target=" + 'https%3A%2F%2Fnics.larc.nasa.gov%2Fdownloads%2FZScaler%2FZscaler-windows-4.6.0.200-installer-x64.msi' + anchor;
+			}
+	});
+});
+</script>
+<div class="container">
+	<h1 class="h4 loader" id="loader">Attempting Single Sign On</h1>
+	<p id="loaderRedirect"></p>
+	<br>
+	<footer id="footer" role="contentinfo">
+	<div class="row">
+		<div class="col-12">
+			<hr/>                
+		</div>          
+	</div>      
+    <div class="row">
+        <p class="col-12 col-md text-center"><b>Website Owner:</b><br>Kyle Cossey</p>
+        <p class="col-12 col-md text-center"><b>Curator:</b><br>Agency Applications Office</p>
+        <p class="col-12 col-md text-center"><a href="https://www.nasa.gov/accessibility/" target="_blank" rel="noopener noreferrer">Accessibility</a></p>
+        <p class="col-12 col-md text-center"><a href="#privacyPolicyModal" data-toggle="modal">Privacy Policy</a></p>     
+        <p class="col-12 col-md text-center"><b>Need Help?</b><br>Call the ESD<br>(877) 677-2123</p>
+        <p class="col-12 col-md text-center"><b>Region:</b><br>m3</p>
+    </div>
+     <div id="privacyPolicyModal" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="privacyPolicyModalLabel" aria-hidden="true" style="display: none;">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h4 id="privacyPolicyModalLabel" class="modal-title">Privacy Policy</h4>
+				<button type="button" class="close" data-dismiss="modal" aria-hidden="true">x</button>
+			</div>
+			<div class="modal-body">
+				<p>AUTHORITY:  42 U.S.C. 2451, et seq., the National Aeronautics and Space Act of 1958, as amended</p>
+				<p>PURPOSE:  To collect information from persons requesting access to NASA assets and/or resources in order to establish an identity and determine eligibility for access.</p>
+				<p>ROUTINE USES:  Use and disclosure of your records within and outside of NASA may occur in accordance with the NASA Security Records System Privacy Act System of Record 
+				Notices published at <a target="_blank" href="https://www.nasa.gov/content/nasa-privacy-act-system-of-records-notices-sorns">https://www.nasa.gov/content/nasa-privacy-act-system-of-records-notices-sorns</a> 
+				and as permitted by the Privacy Act of 1974, as amended (5 U.S.C. 552a(b)).</p>
+				<p>DISCLOSURE:  Providing this information is voluntary; however, failure to provide the requested information may result in the denial of access.</p>
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-light" data-dismiss="modal">Close</button>
+			</div>
+		</div>
+	</div>
+</div>
+</footer>
+</div>
+</body>
+</html>
